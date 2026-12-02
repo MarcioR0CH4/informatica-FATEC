@@ -19,3 +19,17 @@ Apresentação no PowerBI com base nos dados da ANTT
 # Atividade 5 - BI AEB
 <img width="1422" height="772" alt="image" src="https://github.com/user-attachments/assets/b07c912c-b718-45d8-9363-36b7ffea6e03" />
 BI feito com base nos dados de compras feitas pela AEB
+
+# Atividade 7 - Regressão Linear (Vendas de sorvete)
+<img width="870" height="557" alt="image" src="https://github.com/user-attachments/assets/ba1b23d3-74eb-456a-8e4b-16f0146dff21" />
+Atividade que envolveu a extração e limpeza de um dataset, e então a construção de gráficos de regressão linear, primeiro por Excel, e então com auxílio de IA via Google Collab
+
+# Atividade 8 (Parte 1) - Regressão Linear (Notas de Alunos)
+<img width="1362" height="574" alt="image" src="https://github.com/user-attachments/assets/0700cc56-47d1-4f36-a691-d37a422e5c4d" />
+De forma similar à anterior, foi feita a limpeza e estruturação dos dados, e então o gráfico de regressão linear, incluindo linha de tendência.
+
+# Atividade 8 (Parte 2) - Power BI 
+<img width="793" height="597" alt="image" src="https://github.com/user-attachments/assets/f50755f5-9c54-466f-88f3-295abb972af0" />
+Foram extraídos e e estruturados dados no excel, e então foi realizada a criação de uma dashboard interativa no Power BI com 3 vizualizações diferentes.
+
+
